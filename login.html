@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - MF Home Essentials</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="background: var(--bg_color); display: flex; justify-content: center; align-items: center; height: 100vh;">
+
+  <form action="login.php" method="POST" style="background: #fff; padding: 40px; box-shadow: 0 0 10px #ccc; border-radius: 8px; width: 350px;">
+    <h2 style="margin-bottom: 20px; text-align: center;">Login</h2>
+    
+    <label for="email">Email</label><br>
+    <input type="email" name="email" required style="width: 100%; padding: 10px; margin: 10px 0 20px; border: 1px solid var(--border_color);"><br>
+    
+    <label for="password">Password</label><br>
+    <input type="password" name="password" required style="width: 100%; padding: 10px; margin-bottom: 20px; border: 1px solid var(--border_color);"><br>
+
+    <button type="submit" class="btn" style="width: 100%;">Login</button>
+
+    <p style="text-align: center; margin-top: 15px;">Don't have an account? <a href="#">Sign up</a></p>
+  </form>
+
+</body>
+</html>
